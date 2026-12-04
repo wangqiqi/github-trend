@@ -1,14 +1,14 @@
 {
   "generated_from": "data/**/*.json",
-  "total_days": 628,
+  "total_days": 629,
   "first_date": "20250313",
-  "last_date": "20261203",
-  "repo_count": 2623,
+  "last_date": "20261204",
+  "repo_count": 2627,
   "thresholds": {
     "min_appearances": 3,
     "newcomer_window_days": 30,
     "leader_limit": 20,
-    "newcomer_window_start": "20261103"
+    "newcomer_window_start": "20261104"
   },
   "leaders": {
     "gain": [
@@ -16,26 +16,26 @@
         "name": "morluto/rea",
         "url": "https://github.com/morluto/rea",
         "language": "TypeScript",
-        "appearances": 57,
+        "appearances": 58,
         "first_date": "20261006",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 8005,
-        "last_stars": 488097,
-        "gain": 480092,
-        "gain_per_day": 8277.45,
+        "last_stars": 489450,
+        "gain": 481445,
+        "gain_per_day": 8160.08,
         "best_rank": 1
       },
       {
         "name": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
         "language": "Shell",
-        "appearances": 142,
+        "appearances": 143,
         "first_date": "20260425",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 18860,
-        "last_stars": 338343,
-        "gain": 319483,
-        "gain_per_day": 1439.11,
+        "last_stars": 339392,
+        "gain": 320532,
+        "gain_per_day": 1437.36,
         "best_rank": 1
       },
       {
@@ -55,13 +55,13 @@
         "name": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
         "language": "TypeScript",
-        "appearances": 180,
+        "appearances": 181,
         "first_date": "20260130",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 112144,
-        "last_stars": 395608,
-        "gain": 283464,
-        "gain_per_day": 923.34,
+        "last_stars": 395642,
+        "gain": 283498,
+        "gain_per_day": 920.45,
         "best_rank": 1
       },
       {
@@ -133,13 +133,13 @@
         "name": "deepseek-ai/deepseek-harness",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
         "language": "TypeScript",
-        "appearances": 68,
+        "appearances": 69,
         "first_date": "20260816",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 125310,
-        "last_stars": 290499,
-        "gain": 165189,
-        "gain_per_day": 1515.5,
+        "last_stars": 290950,
+        "gain": 165640,
+        "gain_per_day": 1505.82,
         "best_rank": 1
       },
       {
@@ -195,6 +195,19 @@
         "best_rank": 1
       },
       {
+        "name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "language": "TypeScript",
+        "appearances": 18,
+        "first_date": "20260624",
+        "last_date": "20261204",
+        "first_stars": 6533,
+        "last_stars": 156286,
+        "gain": 149753,
+        "gain_per_day": 918.73,
+        "best_rank": 2
+      },
+      {
         "name": "affaan-m/everything-claude-code",
         "url": "https://github.com/affaan-m/everything-claude-code",
         "language": "JavaScript",
@@ -206,19 +219,6 @@
         "gain": 147656,
         "gain_per_day": 1419.77,
         "best_rank": 1
-      },
-      {
-        "name": "stablyai/orca",
-        "url": "https://github.com/stablyai/orca",
-        "language": "TypeScript",
-        "appearances": 17,
-        "first_date": "20260624",
-        "last_date": "20261203",
-        "first_stars": 6533,
-        "last_stars": 153498,
-        "gain": 146965,
-        "gain_per_day": 907.19,
-        "best_rank": 2
       },
       {
         "name": "anthropics/claude-code",
@@ -237,13 +237,13 @@
         "name": "DietrichGebert/ponytail",
         "url": "https://github.com/DietrichGebert/ponytail",
         "language": "JavaScript",
-        "appearances": 91,
+        "appearances": 92,
         "first_date": "20260630",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 68545,
-        "last_stars": 204058,
-        "gain": 135513,
-        "gain_per_day": 868.67,
+        "last_stars": 204802,
+        "gain": 136257,
+        "gain_per_day": 867.88,
         "best_rank": 1
       },
       {
@@ -260,17 +260,17 @@
         "best_rank": 1
       },
       {
-        "name": "DigitalPlatDev/FreeDomain",
-        "url": "https://github.com/DigitalPlatDev/FreeDomain",
-        "language": "HTML",
-        "appearances": 39,
-        "first_date": "20250315",
-        "last_date": "20260528",
-        "first_stars": 41153,
-        "last_stars": 170315,
-        "gain": 129162,
-        "gain_per_day": 294.22,
-        "best_rank": 2
+        "name": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "language": "JavaScript",
+        "appearances": 121,
+        "first_date": "20260519",
+        "last_date": "20261204",
+        "first_stars": 187014,
+        "last_stars": 316506,
+        "gain": 129492,
+        "gain_per_day": 650.71,
+        "best_rank": 1
       }
     ],
     "evergreen": [
@@ -278,12 +278,12 @@
         "name": "TheOdinProject/css-exercises",
         "url": "https://github.com/TheOdinProject/css-exercises",
         "language": "HTML",
-        "appearances": 292,
+        "appearances": 293,
         "first_date": "20250320",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 1781,
-        "last_stars": 2749,
-        "gain": 968,
+        "last_stars": 2747,
+        "gain": 966,
         "gain_per_day": 1.55,
         "best_rank": 1
       },
@@ -291,39 +291,52 @@
         "name": "twbs/bootstrap",
         "url": "https://github.com/twbs/bootstrap",
         "language": "JavaScript",
-        "appearances": 275,
+        "appearances": 276,
         "first_date": "20250313",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 171746,
-        "last_stars": 175133,
-        "gain": 3387,
-        "gain_per_day": 5.38,
+        "last_stars": 175136,
+        "gain": 3390,
+        "gain_per_day": 5.37,
         "best_rank": 1
       },
       {
         "name": "firstcontributions/first-contributions",
         "url": "https://github.com/firstcontributions/first-contributions",
         "language": "N/A",
-        "appearances": 270,
+        "appearances": 271,
         "first_date": "20250313",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 47333,
-        "last_stars": 57081,
-        "gain": 9748,
-        "gain_per_day": 15.47,
+        "last_stars": 57090,
+        "gain": 9757,
+        "gain_per_day": 15.46,
         "best_rank": 1
       },
       {
         "name": "tensorflow/tensorflow",
         "url": "https://github.com/tensorflow/tensorflow",
         "language": "C++",
-        "appearances": 268,
+        "appearances": 269,
         "first_date": "20250318",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 188708,
-        "last_stars": 201648,
-        "gain": 12940,
-        "gain_per_day": 20.7,
+        "last_stars": 201688,
+        "gain": 12980,
+        "gain_per_day": 20.73,
+        "best_rank": 1
+      },
+      {
+        "name": "github/gitignore",
+        "url": "https://github.com/github/gitignore",
+        "language": "N/A",
+        "appearances": 259,
+        "first_date": "20250316",
+        "last_date": "20261204",
+        "first_stars": 165056,
+        "last_stars": 176505,
+        "gain": 11449,
+        "gain_per_day": 18.23,
         "best_rank": 1
       },
       {
@@ -340,19 +353,6 @@
         "best_rank": 1
       },
       {
-        "name": "github/gitignore",
-        "url": "https://github.com/github/gitignore",
-        "language": "N/A",
-        "appearances": 258,
-        "first_date": "20250316",
-        "last_date": "20261203",
-        "first_stars": 165056,
-        "last_stars": 176500,
-        "gain": 11444,
-        "gain_per_day": 18.25,
-        "best_rank": 1
-      },
-      {
         "name": "FoundationAgents/OpenManus",
         "url": "https://github.com/FoundationAgents/OpenManus",
         "language": "Python",
@@ -366,6 +366,19 @@
         "best_rank": 2
       },
       {
+        "name": "jwasham/coding-interview-university",
+        "url": "https://github.com/jwasham/coding-interview-university",
+        "language": "N/A",
+        "appearances": 232,
+        "first_date": "20250314",
+        "last_date": "20261204",
+        "first_stars": 313186,
+        "last_stars": 365405,
+        "gain": 52219,
+        "gain_per_day": 82.89,
+        "best_rank": 1
+      },
+      {
         "name": "deepseek-ai/DeepSeek-R1",
         "url": "https://github.com/deepseek-ai/DeepSeek-R1",
         "language": "N/A",
@@ -376,19 +389,6 @@
         "last_stars": 91731,
         "gain": 5315,
         "gain_per_day": 17.15,
-        "best_rank": 1
-      },
-      {
-        "name": "jwasham/coding-interview-university",
-        "url": "https://github.com/jwasham/coding-interview-university",
-        "language": "N/A",
-        "appearances": 231,
-        "first_date": "20250314",
-        "last_date": "20261203",
-        "first_stars": 313186,
-        "last_stars": 365347,
-        "gain": 52161,
-        "gain_per_day": 82.93,
         "best_rank": 1
       },
       {
@@ -408,9 +408,9 @@
         "name": "nightscout/cgm-remote-monitor",
         "url": "https://github.com/nightscout/cgm-remote-monitor",
         "language": "JavaScript",
-        "appearances": 215,
+        "appearances": 216,
         "first_date": "20250313",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 2490,
         "last_stars": 2867,
         "gain": 377,
@@ -525,13 +525,13 @@
         "name": "openclaw/openclaw",
         "url": "https://github.com/openclaw/openclaw",
         "language": "TypeScript",
-        "appearances": 180,
+        "appearances": 181,
         "first_date": "20260130",
-        "last_date": "20261203",
+        "last_date": "20261204",
         "first_stars": 112144,
-        "last_stars": 395608,
-        "gain": 283464,
-        "gain_per_day": 923.34,
+        "last_stars": 395642,
+        "gain": 283498,
+        "gain_per_day": 920.45,
         "best_rank": 1
       }
     ],
@@ -602,19 +602,6 @@
         "best_rank": 6
       },
       {
-        "name": "floci-io/floci",
-        "url": "https://github.com/floci-io/floci",
-        "language": "Java",
-        "appearances": 2,
-        "first_date": "20261103",
-        "last_date": "20261104",
-        "first_stars": 28546,
-        "last_stars": 29470,
-        "gain": 924,
-        "gain_per_day": 924.0,
-        "best_rank": 4
-      },
-      {
         "name": "meta/astryx",
         "url": "https://github.com/meta/astryx",
         "language": "TypeScript",
@@ -625,6 +612,19 @@
         "last_stars": 26320,
         "gain": 12047,
         "gain_per_day": 2409.4,
+        "best_rank": 1
+      },
+      {
+        "name": "andrewyng/openworker",
+        "url": "https://github.com/andrewyng/openworker",
+        "language": "Python",
+        "appearances": 2,
+        "first_date": "20261114",
+        "last_date": "20261204",
+        "first_stars": 19186,
+        "last_stars": 20342,
+        "gain": 1156,
+        "gain_per_day": 57.8,
         "best_rank": 1
       },
       {
@@ -639,32 +639,6 @@
         "gain": 2658,
         "gain_per_day": 886.0,
         "best_rank": 1
-      },
-      {
-        "name": "andrewyng/openworker",
-        "url": "https://github.com/andrewyng/openworker",
-        "language": "Python",
-        "appearances": 1,
-        "first_date": "20261114",
-        "last_date": "20261114",
-        "first_stars": 19186,
-        "last_stars": 19186,
-        "gain": 0,
-        "gain_per_day": null,
-        "best_rank": 2
-      },
-      {
-        "name": "Usagi-org/ai-goofish-monitor",
-        "url": "https://github.com/Usagi-org/ai-goofish-monitor",
-        "language": "Python",
-        "appearances": 2,
-        "first_date": "20261103",
-        "last_date": "20261105",
-        "first_stars": 16301,
-        "last_stars": 17468,
-        "gain": 1167,
-        "gain_per_day": 583.5,
-        "best_rank": 2
       },
       {
         "name": "google-deepmind/mujoco",
@@ -691,6 +665,19 @@
         "gain": 0,
         "gain_per_day": null,
         "best_rank": 8
+      },
+      {
+        "name": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "language": "TypeScript",
+        "appearances": 1,
+        "first_date": "20261204",
+        "last_date": "20261204",
+        "first_stars": 17048,
+        "last_stars": 17048,
+        "gain": 0,
+        "gain_per_day": null,
+        "best_rank": 3
       },
       {
         "name": "The-PR-Agent/pr-agent",
@@ -795,6 +782,19 @@
         "gain": 0,
         "gain_per_day": null,
         "best_rank": 8
+      },
+      {
+        "name": "shadcn/improve",
+        "url": "https://github.com/shadcn/improve",
+        "language": "N/A",
+        "appearances": 1,
+        "first_date": "20261111",
+        "last_date": "20261111",
+        "first_stars": 10686,
+        "last_stars": 10686,
+        "gain": 0,
+        "gain_per_day": null,
+        "best_rank": 4
       }
     ]
   }
