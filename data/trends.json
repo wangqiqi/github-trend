@@ -1,9 +1,9 @@
 {
   "generated_from": "data/**/*.json",
-  "total_days": 632,
+  "total_days": 633,
   "first_date": "20250313",
   "last_date": "20261208",
-  "repo_count": 2632,
+  "repo_count": 2635,
   "thresholds": {
     "min_appearances": 3,
     "newcomer_window_days": 30,
@@ -20,9 +20,9 @@
         "first_date": "20261006",
         "last_date": "20261208",
         "first_stars": 8005,
-        "last_stars": 492549,
-        "gain": 484544,
-        "gain_per_day": 7691.17,
+        "last_stars": 493651,
+        "gain": 485646,
+        "gain_per_day": 7708.67,
         "best_rank": 1
       },
       {
@@ -33,9 +33,9 @@
         "first_date": "20260425",
         "last_date": "20261208",
         "first_stars": 18860,
-        "last_stars": 342036,
-        "gain": 323176,
-        "gain_per_day": 1423.68,
+        "last_stars": 342844,
+        "gain": 323984,
+        "gain_per_day": 1427.24,
         "best_rank": 1
       },
       {
@@ -59,9 +59,9 @@
         "first_date": "20260130",
         "last_date": "20261208",
         "first_stars": 112144,
-        "last_stars": 395815,
-        "gain": 283671,
-        "gain_per_day": 909.2,
+        "last_stars": 395869,
+        "gain": 283725,
+        "gain_per_day": 909.38,
         "best_rank": 1
       },
       {
@@ -124,9 +124,9 @@
         "first_date": "20260816",
         "last_date": "20261208",
         "first_stars": 125310,
-        "last_stars": 291943,
-        "gain": 166633,
-        "gain_per_day": 1461.69,
+        "last_stars": 292330,
+        "gain": 167020,
+        "gain_per_day": 1465.09,
         "best_rank": 1
       },
       {
@@ -169,6 +169,19 @@
         "best_rank": 1
       },
       {
+        "name": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "language": "TypeScript",
+        "appearances": 21,
+        "first_date": "20260624",
+        "last_date": "20261208",
+        "first_stars": 6533,
+        "last_stars": 166322,
+        "gain": 159789,
+        "gain_per_day": 956.82,
+        "best_rank": 2
+      },
+      {
         "name": "msitarzewski/agency-agents",
         "url": "https://github.com/msitarzewski/agency-agents",
         "language": "Shell",
@@ -193,19 +206,6 @@
         "gain": 156871,
         "gain_per_day": 256.74,
         "best_rank": 1
-      },
-      {
-        "name": "stablyai/orca",
-        "url": "https://github.com/stablyai/orca",
-        "language": "TypeScript",
-        "appearances": 21,
-        "first_date": "20260624",
-        "last_date": "20261208",
-        "first_stars": 6533,
-        "last_stars": 163279,
-        "gain": 156746,
-        "gain_per_day": 938.6,
-        "best_rank": 2
       },
       {
         "name": "affaan-m/everything-claude-code",
@@ -241,9 +241,9 @@
         "first_date": "20260630",
         "last_date": "20261208",
         "first_stars": 68545,
-        "last_stars": 206645,
-        "gain": 138100,
-        "gain_per_day": 857.76,
+        "last_stars": 207249,
+        "gain": 138704,
+        "gain_per_day": 861.52,
         "best_rank": 1
       },
       {
@@ -254,9 +254,9 @@
         "first_date": "20260519",
         "last_date": "20261208",
         "first_stars": 187014,
-        "last_stars": 318546,
-        "gain": 131532,
-        "gain_per_day": 647.94,
+        "last_stars": 319483,
+        "gain": 132469,
+        "gain_per_day": 652.56,
         "best_rank": 1
       },
       {
@@ -282,8 +282,8 @@
         "first_date": "20250320",
         "last_date": "20261208",
         "first_stars": 1781,
-        "last_stars": 2747,
-        "gain": 966,
+        "last_stars": 2750,
+        "gain": 969,
         "gain_per_day": 1.54,
         "best_rank": 1
       },
@@ -295,9 +295,9 @@
         "first_date": "20250313",
         "last_date": "20261208",
         "first_stars": 171746,
-        "last_stars": 175157,
-        "gain": 3411,
-        "gain_per_day": 5.37,
+        "last_stars": 175168,
+        "gain": 3422,
+        "gain_per_day": 5.39,
         "best_rank": 1
       },
       {
@@ -308,9 +308,9 @@
         "first_date": "20250313",
         "last_date": "20261208",
         "first_stars": 47333,
-        "last_stars": 57117,
-        "gain": 9784,
-        "gain_per_day": 15.41,
+        "last_stars": 57127,
+        "gain": 9794,
+        "gain_per_day": 15.42,
         "best_rank": 1
       },
       {
@@ -321,9 +321,9 @@
         "first_date": "20250318",
         "last_date": "20261208",
         "first_stars": 188708,
-        "last_stars": 201441,
-        "gain": 12733,
-        "gain_per_day": 20.21,
+        "last_stars": 201456,
+        "gain": 12748,
+        "gain_per_day": 20.23,
         "best_rank": 1
       },
       {
@@ -334,9 +334,9 @@
         "first_date": "20250316",
         "last_date": "20261208",
         "first_stars": 165056,
-        "last_stars": 176717,
-        "gain": 11661,
-        "gain_per_day": 18.45,
+        "last_stars": 176725,
+        "gain": 11669,
+        "gain_per_day": 18.46,
         "best_rank": 1
       },
       {
@@ -373,9 +373,9 @@
         "first_date": "20250314",
         "last_date": "20261208",
         "first_stars": 313186,
-        "last_stars": 365485,
-        "gain": 52299,
-        "gain_per_day": 82.49,
+        "last_stars": 365542,
+        "gain": 52356,
+        "gain_per_day": 82.58,
         "best_rank": 1
       },
       {
@@ -529,9 +529,9 @@
         "first_date": "20260130",
         "last_date": "20261208",
         "first_stars": 112144,
-        "last_stars": 395815,
-        "gain": 283671,
-        "gain_per_day": 909.2,
+        "last_stars": 395869,
+        "gain": 283725,
+        "gain_per_day": 909.38,
         "best_rank": 1
       }
     ],
@@ -561,6 +561,19 @@
         "gain": 4380,
         "gain_per_day": 1460.0,
         "best_rank": 1
+      },
+      {
+        "name": "prettier/prettier",
+        "url": "https://github.com/prettier/prettier",
+        "language": "JavaScript",
+        "appearances": 1,
+        "first_date": "20261208",
+        "last_date": "20261208",
+        "first_stars": 52647,
+        "last_stars": 52647,
+        "gain": 0,
+        "gain_per_day": null,
+        "best_rank": 5
       },
       {
         "name": "elementalsouls/Claude-BugHunter",
@@ -596,9 +609,9 @@
         "first_date": "20261114",
         "last_date": "20261208",
         "first_stars": 19186,
-        "last_stars": 21924,
-        "gain": 2738,
-        "gain_per_day": 114.08,
+        "last_stars": 22145,
+        "gain": 2959,
+        "gain_per_day": 123.29,
         "best_rank": 1
       },
       {
@@ -609,9 +622,9 @@
         "first_date": "20261204",
         "last_date": "20261208",
         "first_stars": 17048,
-        "last_stars": 20600,
-        "gain": 3552,
-        "gain_per_day": 888.0,
+        "last_stars": 21482,
+        "gain": 4434,
+        "gain_per_day": 1108.5,
         "best_rank": 3
       },
       {
@@ -652,6 +665,19 @@
         "gain": 0,
         "gain_per_day": null,
         "best_rank": 8
+      },
+      {
+        "name": "cactus-compute/cactus",
+        "url": "https://github.com/cactus-compute/cactus",
+        "language": "Python",
+        "appearances": 1,
+        "first_date": "20261208",
+        "last_date": "20261208",
+        "first_stars": 15268,
+        "last_stars": 15268,
+        "gain": 0,
+        "gain_per_day": null,
+        "best_rank": 10
       },
       {
         "name": "we-promise/sure",
@@ -745,6 +771,19 @@
         "best_rank": 9
       },
       {
+        "name": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "language": "Python",
+        "appearances": 2,
+        "first_date": "20261206",
+        "last_date": "20261208",
+        "first_stars": 7073,
+        "last_stars": 9975,
+        "gain": 2902,
+        "gain_per_day": 1451.0,
+        "best_rank": 1
+      },
+      {
         "name": "getarcaneapp/arcane",
         "url": "https://github.com/getarcaneapp/arcane",
         "language": "Go",
@@ -756,45 +795,6 @@
         "gain": 1095,
         "gain_per_day": 547.5,
         "best_rank": 5
-      },
-      {
-        "name": "tailscale/tailcat",
-        "url": "https://github.com/tailscale/tailcat",
-        "language": "Go",
-        "appearances": 1,
-        "first_date": "20261113",
-        "last_date": "20261113",
-        "first_stars": 9352,
-        "last_stars": 9352,
-        "gain": 0,
-        "gain_per_day": null,
-        "best_rank": 10
-      },
-      {
-        "name": "ethanplusai/sellbird",
-        "url": "https://github.com/ethanplusai/sellbird",
-        "language": "Python",
-        "appearances": 3,
-        "first_date": "20261204",
-        "last_date": "20261208",
-        "first_stars": 8334,
-        "last_stars": 8969,
-        "gain": 635,
-        "gain_per_day": 158.75,
-        "best_rank": 2
-      },
-      {
-        "name": "RinDig/icm-architect",
-        "url": "https://github.com/RinDig/icm-architect",
-        "language": "Python",
-        "appearances": 2,
-        "first_date": "20261206",
-        "last_date": "20261208",
-        "first_stars": 7073,
-        "last_stars": 8825,
-        "gain": 1752,
-        "gain_per_day": 876.0,
-        "best_rank": 1
       }
     ]
   }
