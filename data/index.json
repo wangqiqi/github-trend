@@ -1,8 +1,8 @@
 {
-  "total_files": 655,
-  "total_days": 652,
+  "total_files": 656,
+  "total_days": 653,
   "first_date": "20250313",
-  "last_date": "20261230",
+  "last_date": "20261231",
   "files": [
     {
       "date": "20250313",
@@ -3278,6 +3278,11 @@
       "date": "20261230",
       "markdown": "data/2026/12/20261230.md",
       "json": "data/2026/12/20261230.json"
+    },
+    {
+      "date": "20261231",
+      "markdown": "data/2026/12/20261231.md",
+      "json": "data/2026/12/20261231.json"
     }
   ]
 }
